@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlobalScope Research | Global Business Research &amp; Intelligence</title>
+<meta name="description" content="GlobalScope Research is an independent research publication on global companies, industries, markets, business models and emerging opportunities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1f3a;--navy2:#13305a;--gold:#b8924a;--ink:#1c2533;--muted:#5b6678;--line:#e4e8ee;--soft:#f5f7fa;
+--serif:'Playfair Display',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:42px;height:42px;flex:none}
+.brand b{display:block;font-family:var(--serif);font-size:20px;color:var(--navy);line-height:1.1}
+.brand small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+nav ul{display:flex;gap:30px;list-style:none}
+nav a{font-size:14px;font-weight:500;color:var(--navy);padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a.active{border-color:var(--gold)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px;color:var(--navy);cursor:pointer;font-family:inherit}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 24px;font-size:14px;font-weight:600;border-radius:3px;border:1.5px solid var(--navy);transition:.2s;cursor:pointer;font-family:inherit;text-align:center}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy2)}
+.btn-outline{background:#fff;color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn-gold:hover{background:#a07f3b;border-color:#a07f3b}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;border:1px solid rgba(184,146,74,.35);border-radius:50%;box-shadow:0 0 0 60px rgba(184,146,74,.05),0 0 0 120px rgba(184,146,74,.04)}
+.hero .wrap{padding-top:96px;padding-bottom:96px;position:relative;z-index:1}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px;display:block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,5.5vw,62px);line-height:1.12;max-width:760px;margin-bottom:22px}
+.hero p.lead{font-size:18px;max-width:640px;color:#d3dcea;margin-bottom:12px}
+.tagline{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:17px;margin-bottom:34px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-outline:hover{background:#fff;color:var(--navy)}
+
+/* Sections */
+section.block{padding:84px 0}
+section.alt{background:var(--soft)}
+.sec-head{max-width:640px;margin-bottom:46px}
+.sec-head h2,.page-title h1{font-family:var(--serif);color:var(--navy);font-size:clamp(28px,3.6vw,38px);line-height:1.2;margin-bottom:12px}
+.sec-head h2::after,.page-title h1::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin-top:16px}
+.sec-head p,.page-title p{color:var(--muted)}
+.page-title{background:var(--soft);border-bottom:1px solid var(--line);padding:64px 0 52px}
+.page-title p{max-width:680px;font-size:17px}
+
+/* Cards */
+.grid{display:grid;gap:26px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:28px;display:flex;flex-direction:column;transition:.25s}
+.card:hover{box-shadow:0 14px 34px rgba(11,31,58,.10);transform:translateY(-3px);border-top-color:var(--gold)}
+.tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:10px}
+.num{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.1em;margin-bottom:6px}
+.card h3{font-family:var(--serif);font-size:21px;line-height:1.3;color:var(--navy);margin-bottom:12px}
+.card p{font-size:15px;color:var(--muted);flex:1}
+.fact{margin-top:16px;padding:12px 14px;background:var(--soft);border-left:3px solid var(--gold);font-size:13px;color:var(--ink);line-height:1.5}
+.fact span{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.meta{font-size:12px;color:var(--muted);margin-top:12px}
+.card .row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.card .row .btn{flex:1;padding:10px 14px;font-size:13px;min-width:120px}
+.cat{padding:26px;border:1px solid var(--line);background:#fff;border-left:3px solid var(--gold)}
+.cat h3{font-family:var(--serif);font-size:19px;color:var(--navy);margin-bottom:8px}
+.cat p{font-size:14.5px;color:var(--muted)}
+.center{text-align:center;margin-top:40px}
+.notice{margin-top:40px;padding:22px 26px;border:1px solid var(--line);border-left:3px solid var(--navy);background:#fff;font-size:14px;color:var(--muted)}
+.notice b{color:var(--navy)}
+.notice a{color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold)}
+
+/* About / Contact */
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.about-grid p{margin-bottom:18px;font-size:17px;color:#33405a}
+.panel{background:var(--navy);color:#fff;padding:34px}
+.panel h3{font-family:var(--serif);color:var(--gold);font-size:20px;margin-bottom:14px}
+.panel li{list-style:none;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.panel li:last-child{border:0}
+.approach{list-style:none}
+.approach li{padding:16px 0 16px 22px;border-bottom:1px solid var(--line);position:relative;font-size:15.5px;color:#33405a}
+.approach li::before{content:"";position:absolute;left:0;top:26px;width:8px;height:8px;background:var(--gold)}
+.contact-box{max-width:620px;border:1px solid var(--line);border-top:3px solid var(--gold);padding:40px;background:#fff}
+.contact-box h3{font-family:var(--serif);font-size:22px;color:var(--navy);margin-bottom:8px}
+.contact-box .mail{display:block;margin:14px 0 24px;font-weight:600;color:var(--navy);word-break:break-all}
+
+/* Footer */
+footer{background:var(--navy);color:#b9c4d6;padding:54px 0 28px;font-size:14px}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer h4{color:#fff;font-family:var(--serif);font-size:16px;margin-bottom:14px}
+footer b.name{font-family:var(--serif);color:#fff;font-size:20px;display:block;margin-bottom:8px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:var(--gold)}
+.disc{padding:20px 0;font-size:12.5px;color:#9fadc4;border-bottom:1px solid rgba(255,255,255,.12)}
+.copy{padding-top:22px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Pages */
+.page{display:none}
+.page.show{display:block}
+
+@media(max-width:900px){
+ .g3{grid-template-columns:1fr 1fr}
+ .about-grid,.foot{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+ .menu-btn{display:block}
+ nav{position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none}
+ nav.open{display:block}
+ nav ul{flex-direction:column;gap:0;padding:8px 24px 16px}
+ nav li a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+ .g3,.g2{grid-template-columns:1fr}
+ .hero .wrap{padding-top:64px;padding-bottom:64px}
+ section.block{padding:56px 0}
+ .contact-box{padding:28px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#home" class="brand" aria-label="GlobalScope Research home">
+   <svg viewBox="0 0 48 48" aria-hidden="true">
+    <rect width="48" height="48" fill="#0b1f3a"/>
+    <circle cx="24" cy="24" r="14" fill="none" stroke="#b8924a" stroke-width="1.6"/>
+    <ellipse cx="24" cy="24" rx="6" ry="14" fill="none" stroke="#b8924a" stroke-width="1.2"/>
+    <path d="M10 24h28M12.5 17h23M12.5 31h23" stroke="#b8924a" stroke-width="1.2" fill="none"/>
+   </svg>
+   <span><b>GlobalScope Research</b><small>Business Intelligence</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav id="nav">
+   <ul>
+    <li><a href="#home" data-p="home">Home</a></li>
+    <li><a href="#reports" data-p="reports">Research Reports</a></li>
+    <li><a href="#categories" data-p="categories">Categories</a></li>
+    <li><a href="#about" data-p="about">About Us</a></li>
+    <li><a href="#contact" data-p="contact">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<div class="page" id="home">
+ <section class="hero">
+  <div class="wrap">
+   <span class="eyebrow">GlobalScope Research</span>
+   <h1>Global Business Research &amp; Intelligence</h1>
+   <p class="lead">GlobalScope Research is an independent research publication focused on global companies, industries, markets, business models and emerging business opportunities.</p>
+   <p class="tagline">Discovering Opportunities. Understanding Markets. Building the Future.</p>
+   <div class="actions">
+    <a class="btn btn-gold" href="#reports">Explore Research Reports</a>
+    <a class="btn btn-outline" href="#about">About Us</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="block">
+  <div class="wrap">
+   <div class="sec-head">
+    <span class="eyebrow">Featured Research</span>
+    <h2>Featured Research Reports</h2>
+    <p>In-depth studies of companies, startups and industries shaping the global economy.</p>
+   </div>
+   <div class="grid g3" id="featured"></div>
+   <div class="center"><a class="btn btn-primary" href="#reports">View Full Research Library</a></div>
+  </div>
+ </section>
+
+ <section class="block alt">
+  <div class="wrap">
+   <div class="sec-head">
+    <span class="eyebrow">Coverage</span>
+    <h2>Research Categories</h2>
+    <p>Our work is organised across five areas of business research.</p>
+   </div>
+   <div class="grid g3" id="homeCats"></div>
+  </div>
+ </section>
+</div>
+
+<!-- REPORTS -->
+<div class="page" id="reports">
+ <div class="page-title"><div class="wrap">
+  <span class="eyebrow">Research Library</span>
+  <h1>Research Reports</h1>
+  <p>Five research reports on global companies, startups and industries. Read each report online or download it as a PDF.</p>
+ </div></div>
+ <section class="block"><div class="wrap">
+  <div class="grid g2" id="library"></div>
+  <div class="notice">
+   <b>Please note:</b> These reports are educational research documents. Financial figures are drawn from the public sources cited in each report and should be verified against the original source before use. Nothing here is investment, legal, tax or financial advice.
+   You can also open the <a href="reports/GlobalScope_Research_Full_Portfolio.pdf" target="_blank" rel="noopener">complete portfolio (all five reports in one PDF)</a>.
+  </div>
+ </div></section>
+</div>
+
+<!-- CATEGORIES -->
+<div class="page" id="categories">
+ <div class="page-title"><div class="wrap">
+  <span class="eyebrow">Coverage</span>
+  <h1>Research Categories</h1>
+  <p>Our research is organised into five areas that together give a complete view of how businesses and markets work.</p>
+ </div></div>
+ <section class="block"><div class="wrap"><div class="grid g3" id="pageCats"></div></div></section>
+</div>
+
+<!-- ABOUT -->
+<div class="page" id="about">
+ <div class="page-title"><div class="wrap">
+  <span class="eyebrow">Who We Are</span>
+  <h1>About Us</h1>
+  <p>An independent research publication on global business.</p>
+ </div></div>
+ <section class="block"><div class="wrap about-grid">
+  <div>
+   <p>GlobalScope Research provides research and insights into global businesses, industries and emerging markets.</p>
+   <p>Our mission is to make business knowledge and market intelligence accessible and understandable.</p>
+   <p>Each report separates reported facts from interpretation, and lists its sources so readers can check the figures themselves.</p>
+   <a class="btn btn-primary" href="#reports">Read Our Research</a>
+  </div>
+  <div class="panel">
+   <h3>What We Cover</h3>
+   <ul>
+    <li>Global companies</li>
+    <li>Startups and emerging businesses</li>
+    <li>Industries and markets</li>
+    <li>Business models and strategy</li>
+    <li>Emerging opportunities</li>
+   </ul>
+  </div>
+ </div></section>
+
+ <section class="block alt"><div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">Methodology</span>
+   <h2>Our Research Approach</h2>
+  </div>
+  <ul class="approach">
+   <li>We prioritise annual reports, regulatory filings, company investor-relations pages and recognised public institutions.</li>
+   <li>We state the reporting period and currency beside financial figures.</li>
+   <li>We do not treat revenue as profit, market capitalisation as company value, or forecasts as guaranteed outcomes.</li>
+   <li>We identify risks and limitations alongside growth opportunities.</li>
+   <li>We provide source links so figures can be verified before they are republished or presented.</li>
+  </ul>
+ </div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="page" id="contact">
+ <div class="page-title"><div class="wrap">
+  <span class="eyebrow">Get in Touch</span>
+  <h1>Contact Us</h1>
+  <p>For research enquiries and business communication, please write to us by email.</p>
+ </div></div>
+ <section class="block"><div class="wrap">
+  <div class="contact-box">
+   <h3>Business Enquiries</h3>
+   <a class="mail" href="mailto:ammikaswathi3@gmail.com">ammikaswathi3@gmail.com</a>
+   <a class="btn btn-gold" href="mailto:ammikaswathi3@gmail.com?subject=Enquiry%20-%20GlobalScope%20Research">Email GlobalScope Research</a>
+  </div>
+ </div></section>
+</div>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div>
+    <b class="name">GlobalScope Research</b>
+    <p>Discovering Opportunities. Understanding Markets. Building the Future.</p>
+   </div>
+   <div>
+    <h4>Explore</h4>
+    <ul>
+     <li><a href="#home">Home</a></li>
+     <li><a href="#reports">Research Reports</a></li>
+     <li><a href="#categories">Categories</a></li>
+     <li><a href="#about">About Us</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>Contact</h4>
+    <ul>
+     <li><a href="mailto:ammikaswathi3@gmail.com">ammikaswathi3@gmail.com</a></li>
+    </ul>
+   </div>
+  </div>
+  <p class="disc">This material is for educational and informational purposes only. It is not investment, legal, tax or financial advice, and it is not an offer to buy or sell securities. Company information can change. GlobalScope Research is not endorsed by, partnered with or affiliated with any company or institution discussed.</p>
+  <div class="copy">
+   <span>&copy; <span id="yr"></span> GlobalScope Research. All rights reserved.</span>
+  </div>
+ </div>
+</footer>
+
+<script>
+/* ---- DATA ----
+   PDFs must be inside the "reports" folder next to this file, with these exact names. */
+const REPORTS=[
+ {n:"01",cat:"Company Research",
+  title:"Reliance Industries Limited – Complete Company Research Report",
+  desc:"Company history, business model, revenue sources, financial performance, competitors and growth opportunities.",
+  fact:"Consolidated revenue of ₹11,75,919 crore in FY2025–26",src:"Source: Reliance Integrated Annual Report FY2025–26",
+  pdf:"reports/reliance-industries-limited.pdf"},
+ {n:"02",cat:"Startup Research",
+  title:"Ninjacart – Startup Business Model and Growth Analysis",
+  desc:"Agritech business model, agricultural supply chain, revenue model, competition and expansion opportunities.",
+  fact:"Revenue of about ₹1,705 crore in FY2024–25",src:"Source: secondary media report of filed accounts; verify before commercial use",
+  pdf:"reports/ninjacart.pdf"},
+ {n:"03",cat:"Company Research",
+  title:"Tesla – Global Company and Business Strategy Analysis",
+  desc:"Electric vehicle industry, business model, financial performance, competitors and energy business.",
+  fact:"2025 total revenue of US$94.827 billion",src:"Source: Tesla 2025 Form 10-K (US SEC)",
+  pdf:"reports/tesla.pdf"},
+ {n:"04",cat:"Business Models",
+  title:"Amazon – Revenue Sources and Business Strategy",
+  desc:"E-commerce, AWS, advertising, subscriptions, financial performance and competitive positioning.",
+  fact:"2025 net sales of US$716.9 billion",src:"Source: Amazon 2025 annual results and Form 10-K (US SEC)",
+  pdf:"reports/amazon.pdf"},
+ {n:"05",cat:"Global Industry Research",
+  title:"Global Agriculture Industry – International Market Research",
+  desc:"Global agriculture trends, market opportunities, supply chains, technology and future growth.",
+  fact:"Agriculture accounts for over 70% of global freshwater withdrawals",src:"Source: FAO, 2025 land and water assessment",
+  pdf:"reports/global-agriculture-industry.pdf"}
+];
+const CATS=[
+ {t:"Company Research",d:"Detailed studies of major global companies: history, operations, finances and strategy."},
+ {t:"Startup Research",d:"Business model and growth analysis of emerging companies and new ventures."},
+ {t:"Global Industry Research",d:"International sector studies covering trends, supply chains and technology."},
+ {t:"Market Intelligence",d:"Insights into market structure, competition and emerging opportunities."},
+ {t:"Business Models",d:"How organisations create, deliver and capture value across revenue streams."}
+];
+
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const card=r=>`<article class="card">
+ <div class="num">REPORT ${r.n}</div>
+ <div class="tag">${esc(r.cat)}</div>
+ <h3>${esc(r.title)}</h3>
+ <p>${esc(r.desc)}</p>
+ <div class="fact">${esc(r.fact)}<span>${esc(r.src)}</span></div>
+ <div class="row">
+  <a class="btn btn-primary" href="${r.pdf}" target="_blank" rel="noopener">Read Report</a>
+  <a class="btn btn-outline" href="${r.pdf}" download>Download PDF</a>
+ </div></article>`;
+const cat=c=>`<div class="cat"><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></div>`;
+
+document.getElementById('featured').innerHTML=REPORTS.slice(0,3).map(card).join('');
+document.getElementById('library').innerHTML=REPORTS.map(card).join('');
+document.getElementById('homeCats').innerHTML=CATS.map(cat).join('');
+document.getElementById('pageCats').innerHTML=CATS.map(cat).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ---- Simple hash router ---- */
+const pages=[...document.querySelectorAll('.page')];
+const links=[...document.querySelectorAll('nav a')];
+const nav=document.getElementById('nav'),menuBtn=document.getElementById('menuBtn');
+function route(){
+ let id=(location.hash||'#home').slice(1);
+ if(!pages.some(p=>p.id===id)) id='home';
+ pages.forEach(p=>p.classList.toggle('show',p.id===id));
+ links.forEach(a=>a.classList.toggle('active',a.dataset.p===id));
+ window.scrollTo(0,0);
+ nav.classList.remove('open');
+ menuBtn.setAttribute('aria-expanded','false');
+}
+menuBtn.addEventListener('click',()=>{const o=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body 
+</html>
